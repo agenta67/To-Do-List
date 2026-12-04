@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List | Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">✓ TaskFlow</div>
+            <p class="subtitle">Organize your day, achieve your goals.</p>
+        </header>
+
+        <main class="todo-card">
+            <div class="card-header">
+                <div>
+                    <h1>My Tasks</h1>
+                    <p id="date"></p>
+                </div>
+                <div class="task-count">
+                    <span id="totalTasks">0</span>
+                    <small>Tasks</small>
+                </div>
+            </div>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="addBtn">+ Add</button>
+            </form>
+
+            
+<div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="active">Active</button>
+    <button class="filter" data-filter="completed">Completed</button>
+    <button class="filter" data-filter="favorites">⭐ Favorites</button>
+</div>
+
+
+            <div id="loading" class="loading">Loading tasks...</div>
+
+            <ul id="taskList"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <span>📝</span>
+                <p>No tasks yet. Add your first task!</p>
+            </div>
+
+            <div class="footer">
+                <span id="remainingTasks">0 tasks remaining</span>
+                <button id="clearCompleted">Clear completed</button>
+            </div>
+        </main>
+
+        <p class="api-status" id="apiStatus">
+            Connecting to API...
+        </p>
+
+        <footer class="page-footer">
+            Made with ❤️ using HTML, CSS & JavaScript
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
